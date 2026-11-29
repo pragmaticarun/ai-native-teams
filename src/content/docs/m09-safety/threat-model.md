@@ -21,7 +21,20 @@ The OWASP GenAI Security Project's list is the most widely used shared vocabular
 | LLM09 | **Vector and Embedding Weaknesses** | Attacks on or leaks through RAG indexes |
 | LLM10 | **Improper Output Handling** | Model output passed unchecked into code, queries, HTML or other systems |
 
-The headline theme reported for the 2026 edition is that **the model will be fooled**: design systems that stay safe when it is. OWASP also publishes a separate **Top 10 for Agentic Applications** (first published December 2025) covering risks specific to autonomous agents ([OWASP agentic top 10](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)). Read it before deploying agents with write access.
+The headline theme reported for the 2026 edition is that **the model will be fooled**: design systems that stay safe when it is. OWASP also publishes a separate **Top 10 for Agentic Applications** (first published December 2025) covering risks specific to autonomous agents ([OWASP agentic top 10](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)). Read it before deploying agents with write access. Its ten entries ([OWASP launch post](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agent), checked 29 November 2026):
+
+| ID | Risk |
+|---|---|
+| ASI01 | Agent Goal Hijack |
+| ASI02 | Tool Misuse |
+| ASI03 | Identity & Privilege Abuse |
+| ASI04 | Agentic Supply Chain Vulnerabilities |
+| ASI05 | Unexpected Code Execution |
+| ASI06 | Memory & Context Poisoning |
+| ASI07 | Insecure Inter-Agent Communication |
+| ASI08 | Cascading Failures |
+| ASI09 | Human-Agent Trust Exploitation |
+| ASI10 | Rogue Agents |
 
 ## A 30-minute threat-modelling routine
 
