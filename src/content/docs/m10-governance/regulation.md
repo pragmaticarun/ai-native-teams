@@ -28,11 +28,11 @@ In 2026 the EU adopted a "Digital Omnibus on AI" that amended the Act's timeline
 | 2 Feb 2025 | Prohibitions; AI literacy |
 | 2 Aug 2025 | General-purpose AI model obligations; AI Office operational |
 | 2 Aug 2026 | Article 50 transparency obligations (disclosing AI interaction, etc.) |
-| 2 Dec 2026 | End of watermarking grace period for systems already on the market; new prohibition on AI that generates non-consensual intimate imagery or child sexual abuse material ("nudifiers") applies |
+| 2 Dec 2026 | End of watermarking grace period for systems already on the market; new prohibition on AI that generates non-consensual intimate imagery or child sexual abuse material ("nudifiers") applies; the Commission confirmed the ban started applying on this date ([European Commission](https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en)) |
 | 2 Dec 2027 | **High-risk obligations for Annex III systems** (e.g. employment, education, credit). Originally 2 Aug 2026 |
 | 2 Aug 2028 | **High-risk obligations for AI in regulated products (Annex I)**. Originally 2 Aug 2027 |
 
-Dates from the sources above as of November 2026. Confirm against the official text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) before relying on them.
+Dates from the sources above, re-checked 6 December 2026. Confirm against the official text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) before relying on them.
 
 ## What this means for most teams
 

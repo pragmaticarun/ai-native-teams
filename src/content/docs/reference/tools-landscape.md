@@ -1,12 +1,12 @@
 ---
-title: Tools landscape (November 2026)
-description: A dated, vendor-neutral map of AI tools by category, with versions checked in November 2026.
+title: Tools landscape (December 2026)
+description: A dated, vendor-neutral map of AI tools by category, with versions checked in December 2026.
 sidebar: { order: 1 }
 ---
 
 AI tools change monthly. This page lists **representative** tools by category so you can find them; inclusion isn't an endorsement and the lists aren't exhaustive. Always use what your organisation has approved.
 
-**Last reviewed: 29 November 2026.** Versions marked with a date were checked against their package registries or GitHub releases on that date.
+**Last reviewed: 6 December 2026.** Versions marked with a date were checked against their package registries or GitHub releases on that date.
 
 ## Assistants and models
 
@@ -19,38 +19,38 @@ AI tools change monthly. This page lists **representative** tools by category so
 
 ## Coding agents
 
-CLI versions from npm, 29 November 2026:
+CLI versions from npm, 6 December 2026:
 
 | Tool | Notes |
 |---|---|
-| Claude Code (`@anthropic-ai/claude-code` 2.1.332) | Terminal, IDE and web; skills, MCP, hooks ([docs](https://docs.claude.com/en/docs/claude-code/overview)) |
-| OpenAI Codex CLI (`@openai/codex` 0.172.0) and Codex cloud | ([Codex cloud](https://developers.openai.com/codex/cloud)) |
-| GitHub Copilot (IDE, CLI `@github/copilot` 1.0.117, coding agent) | Assign an issue, get a PR ([coding agent docs](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent)) |
-| Gemini CLI (`@google/gemini-cli` 0.71.1) | |
+| Claude Code (`@anthropic-ai/claude-code` 2.1.337) | Terminal, IDE and web; skills, MCP, hooks ([docs](https://docs.claude.com/en/docs/claude-code/overview)) |
+| OpenAI Codex CLI (`@openai/codex` 0.174.0) and Codex cloud | ([Codex cloud](https://developers.openai.com/codex/cloud)) |
+| GitHub Copilot (IDE, CLI `@github/copilot` 1.0.121, coding agent) | Assign an issue, get a PR ([coding agent docs](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent)) |
+| Gemini CLI (`@google/gemini-cli` 0.72.0) | |
 | Cursor | IDE agent, background agents; reads `AGENTS.md` and `.cursor/rules` ([rules docs](https://cursor.com/docs/rules)) |
 | Others | Windsurf, Devin, Kiro (spec-driven IDE, [docs](https://kiro.dev/docs/specs/)), JetBrains AI, Amazon Q Developer |
 
-Spec-driven development: **GitHub Spec Kit** v1.4.5 (25 Nov 2026), [github/spec-kit](https://github.com/github/spec-kit).
+Spec-driven development: **GitHub Spec Kit** v1.4.8 (4 Dec 2026), [github/spec-kit](https://github.com/github/spec-kit).
 
 ## Agent frameworks and SDKs
 
-Versions from PyPI/npm, 29 November 2026:
+Versions from PyPI/npm, 6 December 2026:
 
 | Framework | Python | TypeScript |
 |---|---|---|
-| LangGraph | `langgraph` 1.2.24 | `@langchain/langgraph` 1.7.5 |
-| OpenAI Agents SDK | `openai-agents` 0.26.0 | `@openai/agents` 0.22.0 |
-| Claude Agent SDK | `claude-agent-sdk` 0.2.189 | `@anthropic-ai/claude-agent-sdk` 0.3.332 |
-| Pydantic AI | `pydantic-ai` 2.77.0 | |
-| Vercel AI SDK | | `ai` 7.0.184 |
-| Mastra | | `@mastra/core` 1.86.0 |
+| LangGraph | `langgraph` 1.2.25 | `@langchain/langgraph` 1.7.7 |
+| OpenAI Agents SDK | `openai-agents` 0.26.2 | `@openai/agents` 0.23.1 |
+| Claude Agent SDK | `claude-agent-sdk` 0.2.190 | `@anthropic-ai/claude-agent-sdk` 0.3.337 |
+| Pydantic AI | `pydantic-ai` 2.79.0 | |
+| Vercel AI SDK | | `ai` 7.1.1 |
+| Mastra | | `@mastra/core` 1.87.0 |
 
 Durable execution for long-running agents: Temporal, DBOS, Restate, Inngest.
 
 ## MCP
 
 - Spec revision **2026-07-28** ([changelog](https://modelcontextprotocol.io/specification/2026-07-28/changelog)); next targeted for 30 March 2027.
-- Official SDKs (checked 29 November 2026, unchanged): Python `mcp` 2.3.0; TypeScript `@modelcontextprotocol/server` and `@modelcontextprotocol/client` 2.4.0; plus other languages.
+- Official SDKs (checked 6 December 2026, unchanged): Python `mcp` 2.3.0; TypeScript `@modelcontextprotocol/server` and `@modelcontextprotocol/client` 2.4.0; plus other languages.
 - Debugging: MCP Inspector.
 - Many vendors publish official MCP servers for their products. Check the publisher before installing ([M5](/ai-native-teams/m05-agents/mcp/#choosing-and-approving-mcp-servers)).
 
@@ -66,7 +66,7 @@ Durable execution for long-running agents: Temporal, DBOS, Restate, Inngest.
 
 ## Evals and observability
 
-Versions from PyPI/npm, 29 November 2026: `inspect-ai` 0.3.292 ([Inspect](https://inspect.aisi.org.uk/)), `promptfoo` 0.126.0 ([docs](https://www.promptfoo.dev/docs/intro/)), `deepeval` 4.3.6, `ragas` 0.4.4, `braintrust` 0.53.0, `langsmith` 0.16.2, `arize-phoenix` 22.1.0, `logfire` 6.0.1. Also Langfuse and Weights & Biases Weave. OpenTelemetry [GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/).
+Versions from PyPI/npm, 6 December 2026: `inspect-ai` 0.3.295 ([Inspect](https://inspect.aisi.org.uk/)), `promptfoo` 0.127.0 ([docs](https://www.promptfoo.dev/docs/intro/)), `deepeval` 4.3.7, `ragas` 0.4.4, `braintrust` 0.55.0, `langsmith` 0.16.8, `arize-phoenix` 22.1.0, `logfire` 6.2.0. Also Langfuse and Weights & Biases Weave. OpenTelemetry [GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/).
 
 ## Automation and agent builders
 
