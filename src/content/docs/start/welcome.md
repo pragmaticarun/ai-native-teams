@@ -43,4 +43,4 @@ A 13-week cohort at ~3 hours per person per week covers everything. A compressed
 - **Use real work, safely.** Labs are designed around your actual tasks. Until you finish [M10 · Governance](/ai-native-teams/m10-governance/), use only tools your organisation has approved and keep confidential data out of consumer tools.
 - **Measure, don't vibe.** "It feels faster" is a hypothesis. M8 and M12 show how to check.
 - **Share failures.** The fastest-learning teams make it normal to post "AI got this badly wrong, here's why".
-- **Dates matter.** AI tools change monthly. Content was last reviewed in **November 2026**; check the [tools landscape](/ai-native-teams/reference/tools-landscape/) for what changed.
+- **Dates matter.** AI tools change monthly. Content was last reviewed in **December 2026**; check the [tools landscape](/ai-native-teams/reference/tools-landscape/) for what changed.
