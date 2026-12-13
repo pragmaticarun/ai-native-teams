@@ -32,7 +32,7 @@ In 2026 the EU adopted a "Digital Omnibus on AI" that amended the Act's timeline
 | 2 Dec 2027 | **High-risk obligations for Annex III systems** (e.g. employment, education, credit). Originally 2 Aug 2026 |
 | 2 Aug 2028 | **High-risk obligations for AI in regulated products (Annex I)**. Originally 2 Aug 2027 |
 
-Dates from the sources above, re-checked 6 December 2026. Confirm against the official text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) before relying on them.
+Dates from the sources above, re-checked 13 December 2026. Confirm against the official text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) before relying on them.
 
 ## What this means for most teams
 
