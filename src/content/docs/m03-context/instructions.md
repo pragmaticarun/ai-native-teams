@@ -11,7 +11,7 @@ Persistent instructions are the highest-leverage context you control: written on
 | Tool type | Mechanism (names vary by product) |
 |---|---|
 | Chat assistants | Custom instructions, profile preferences, **projects** or **custom assistants** with instructions and knowledge files |
-| Coding agents | **`AGENTS.md`**, an open Markdown format read by many coding agents ([agents.md](https://agents.md/)), and tool-specific files such as `CLAUDE.md` or Cursor's `.cursor/rules/` ([Cursor rules docs](https://cursor.com/docs/rules)) |
+| Coding agents | **`AGENTS.md`**, an open Markdown format read by many coding agents ([agents.md](https://agents.md/)), and tool-specific files such as `CLAUDE.md` or `.grok/rules/` and `.cursor/rules/` in Grok Build, formerly Cursor ([rules docs](https://docs.grok.com/build/features/project-rules)) |
 | Automations and agents you build | The system prompt in your workflow or agent configuration |
 
 AGENTS.md is now stewarded by the Linux Foundation's Agentic AI Foundation, alongside MCP ([announcement](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)).

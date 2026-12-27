@@ -6,11 +6,11 @@ sidebar: { order: 2 }
 
 ## The kinds
 
-| Kind | Examples (Nov 2026) | Best for |
+| Kind | Examples (Dec 2026) | Best for |
 |---|---|---|
-| **IDE agents** | Cursor, GitHub Copilot in VS Code and JetBrains, Windsurf, and agent modes in other IDEs | Interactive work where you watch and steer |
-| **Terminal / CLI agents** | Claude Code, OpenAI Codex CLI, GitHub Copilot CLI, Gemini CLI | Multi-file changes, running tests and tools, scripting agents into workflows |
-| **Cloud / background agents** | GitHub Copilot coding agent (assign an issue, get a PR), Codex cloud, Cursor background agents, Claude Code on the web, Devin | Well-specified tasks you hand off and review later; parallel work |
+| **IDE agents** | Grok Build (formerly Cursor), GitHub Copilot in VS Code and JetBrains, Devin Desktop (formerly Windsurf), and agent modes in other IDEs | Interactive work where you watch and steer |
+| **Terminal / CLI agents** | Claude Code, OpenAI Codex CLI, GitHub Copilot CLI, Gemini CLI, Antigravity CLI | Multi-file changes, running tests and tools, scripting agents into workflows |
+| **Cloud / background agents** | GitHub Copilot cloud agent (assign an issue, get a PR), Codex cloud, Grok Build cloud agents, Claude Code on the web, Devin | Well-specified tasks you hand off and review later; parallel work |
 | **AI code review** | Review bots and agent review features on pull requests | A first-pass review on every PR; catching obvious issues before humans look |
 
 Tool names and capabilities change quickly. See the dated [tools landscape](/ai-native-teams/reference/tools-landscape/). The patterns below are stable.
