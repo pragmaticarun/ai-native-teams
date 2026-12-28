@@ -20,7 +20,7 @@ MCP was introduced by Anthropic in November 2024 and has been contributed to the
 
 Most people use MCP without writing any code: they add a server (a "connector" or "integration") in their assistant's settings and sign in.
 
-## Where the spec is (November 2026)
+## Where the spec is (December 2026)
 
 The current specification revision is **`2026-07-28`**. It made the protocol **stateless** (no initialisation handshake or protocol-level sessions; version and capabilities travel with each request), added server discovery, and deprecated some older features ([changelog](https://modelcontextprotocol.io/specification/2026-07-28/changelog)). In November 2026 the maintainers announced a six-month release cycle, with the next revision targeted for 30 March 2027 ([release cycle post](https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/)). For non-builders the practical point is: **MCP is stable enough to standardise on, and it keeps evolving, so keep clients and servers updated.**
 
